@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yuxor 3D V4"
+  short_description: "3D hikâye üretimi ve YouTube Shorts yükleme"
+  default_prompt: "Use $yuxor-3d-v4 to create a vertical story and prepare its YouTube Shorts package."
